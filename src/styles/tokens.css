@@ -1,0 +1,114 @@
+/* ==========================================================================
+   باشگاه امید ـ خانه هنر نوجوان فارس
+   Design Tokens — سیستم متمرکز توکن‌های طراحی مبتنی بر هویت بصری برند
+   ========================================================================== */
+
+:root {
+  /* 1. Brand Core Palette (مستخرج مستقیم از سند هویت بصری) */
+  --color-brand-blue: #172497;         /* آبی عمیق هنری: عمق، اعتماد، جدیت و اندیشه */
+  --color-brand-blue-dark: #0F186B;    /* تیره‌سازی کنترل‌شده برای حالت Hover/Active */
+  --color-brand-blue-soft: #DCE1F7;    /* تنت ملایم برای سطوح انتخاب‌شده */
+
+  --color-brand-green: #19DE47;        /* سبز خلاق و زنده: رشد، پویایی، زندگی و امید */
+  --color-brand-green-ink: #0C7A26;    /* سبز تیره دسترس‌پذیر برای متن روی سطوح روشن (AA >= 4.5:1) */
+  --color-brand-green-soft: #D6F6DE;   /* تنت ملایم سبز */
+
+  --color-accent-orange: #E15224;      /* نارنجی آتشی پویا (کاربرد محدود و هدفمند) */
+  --color-accent-orange-ink: #B43810;  /* نارنجی تیره دسترس‌پذیر برای متن روی سطوح روشن */
+  --color-accent-orange-soft: #F9DFD6;
+
+  --color-accent-lime: #CCDF49;        /* زرد لیمویی گرم (نقطه تأکید روی سطوح تیره) */
+  --color-accent-lime-ink: #5A650B;
+
+  /* 2. Neutral & Surface System (Flat Design — بدون سایه تزئینی) */
+  --color-surface-canvas: #E7ECF0;     /* خاکستری آبی مه‌آلود — سطح اصلی */
+  --color-surface-elevated: #F3F6F8;   /* سطح روشن‌تر برای تمایز تحریریه‌ای */
+  --color-surface-pure: #FFFFFF;       /* سطح خالص برای ورودی‌های فرم و دیالوگ‌ها */
+  --color-surface-subtle: #DAE2E8;     /* سطح خنثی متراکم‌تر برای ردیف‌ها و Hover */
+  --color-surface-ink: #0D1321;        /* سرمه‌ای جوهری عمیق — بخش‌های تیره و فوتر */
+  --color-surface-ink-elevated: #151E33;
+
+  /* 3. Ink & Text Hierarchy (کنتراست مطابق WCAG 2.2 AA) */
+  --color-ink-primary: #0D1321;        /* کنتراست ~15.4:1 روی #E7ECF0 */
+  --color-ink-secondary: #2B3648;      /* کنتراست ~10.1:1 روی #E7ECF0 */
+  --color-ink-muted: #4D5B6E;          /* کنتراست ~5.8:1 روی #E7ECF0 */
+  --color-ink-inverse: #F3F6F8;        /* متن روشن روی #0D1321 و #172497 */
+  --color-ink-inverse-muted: #B6C2D1;  /* متن فرعی روی سطوح تیره */
+
+  /* 4. Hairline Borders & Structural Dividers (سبک سوئیسی) */
+  --color-border-subtle: rgba(13, 19, 33, 0.14);
+  --color-border-strong: rgba(13, 19, 33, 0.34);
+  --color-border-inverse: rgba(231, 236, 240, 0.22);
+
+  /* 5. Brand Signature Gradient (محدود به نقاط کانونی و امضای بصری) */
+  --gradient-brand: linear-gradient(125deg, #172497 0%, #0E6E8B 48%, #19DE47 100%);
+  --gradient-brand-reverse: linear-gradient(305deg, #172497 0%, #0E6E8B 48%, #19DE47 100%);
+
+  /* 6. Semantic Status Tokens */
+  --color-status-success-bg: #D6F6DE;
+  --color-status-success-ink: #095C1C;
+  --color-status-warning-bg: #F3F6D3;
+  --color-status-warning-ink: #4F5907;
+  --color-status-danger-bg: #FADCD3;
+  --color-status-danger-ink: #9E2B0A;
+  --color-status-info-bg: #DCE1F7;
+  --color-status-info-ink: #172497;
+  --color-focus-ring: #172497;
+  --color-focus-ring-inverse: #CCDF49;
+
+  /* 7. Typography Tokens (تایپوگرافی هندسی فارسی) */
+  --font-sans: 'Vazirmatn', 'IRANSansX', 'Segoe UI', Tahoma, sans-serif;
+  --font-mono: ui-monospace, 'SFMono-Regular', Menlo, Consolas, monospace;
+
+  --text-display: clamp(2.125rem, 4.4vw, 3.85rem);
+  --text-h1: clamp(1.75rem, 3vw, 2.75rem);
+  --text-h2: clamp(1.375rem, 2.1vw, 2rem);
+  --text-h3: clamp(1.125rem, 1.4vw, 1.375rem);
+  --text-lead: clamp(1.0625rem, 1.25vw, 1.25rem);
+  --text-body: 1rem;
+  --text-sm: 0.875rem;
+  --text-xs: 0.75rem;
+
+  --leading-tight: 1.25;
+  --leading-snug: 1.45;
+  --leading-body: 1.85;
+
+  /* 8. Modular Spacing Scale (مضرب ۴ و ۸ پیکسل) */
+  --space-1: 0.25rem;   /* 4px */
+  --space-2: 0.5rem;    /* 8px */
+  --space-3: 0.75rem;   /* 12px */
+  --space-4: 1rem;      /* 16px */
+  --space-5: 1.25rem;   /* 20px */
+  --space-6: 1.5rem;    /* 24px */
+  --space-8: 2rem;      /* 32px */
+  --space-10: 2.5rem;   /* 40px */
+  --space-12: 3rem;     /* 48px */
+  --space-16: 4rem;     /* 64px */
+  --space-20: 5rem;     /* 80px */
+  --space-24: 6rem;     /* 96px */
+
+  /* 9. Grid & Container System */
+  --container-max: 1320px;
+  --container-gutter: clamp(1rem, 3vw, 2.5rem);
+  --grid-gap: 1.5rem;
+  --header-height: 76px;
+
+  /* 10. Shape & Radius System (گوشه‌های تیز و کنترل‌شده — بدون Pill عمومی) */
+  --radius-none: 0px;
+  --radius-xs: 2px;
+  --radius-sm: 4px;
+  --radius-md: 6px;
+
+  /* 11. Motion Tokens (حرکت هندسی، کوتاه و هدفمند) */
+  --ease-geometric: cubic-bezier(0.2, 0.8, 0.2, 1);
+  --duration-fast: 150ms;
+  --duration-base: 220ms;
+  --duration-slow: 360ms;
+
+  /* 12. Z-Index Scale */
+  --z-base: 1;
+  --z-header: 40;
+  --z-drawer: 60;
+  --z-dialog: 80;
+  --z-toast: 100;
+}

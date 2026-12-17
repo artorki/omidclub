@@ -1,0 +1,153 @@
+/* ==========================================================================
+   Responsive Modular Swiss Grid (12 Desktop / 8 Tablet / 4 Mobile)
+   ========================================================================== */
+
+.container {
+  width: 100%;
+  max-width: var(--container-max);
+  margin-inline: auto;
+  padding-inline: var(--container-gutter);
+}
+
+.grid-12 {
+  display: grid;
+  grid-template-columns: repeat(12, minmax(0, 1fr));
+  gap: var(--grid-gap);
+}
+
+.col-span-12 { grid-column: span 12; }
+.col-span-8 { grid-column: span 8; }
+.col-span-7 { grid-column: span 7; }
+.col-span-6 { grid-column: span 6; }
+.col-span-5 { grid-column: span 5; }
+.col-span-4 { grid-column: span 4; }
+.col-span-3 { grid-column: span 3; }
+
+@media (max-width: 1024px) {
+  .grid-12 {
+    grid-template-columns: repeat(8, minmax(0, 1fr));
+  }
+
+  .col-span-8,
+  .col-span-7,
+  .col-span-6,
+  .col-span-5,
+  .col-span-4,
+  .col-span-3 {
+    grid-column: span 8;
+  }
+
+  .md-span-4 {
+    grid-column: span 4;
+  }
+}
+
+@media (max-width: 640px) {
+  .grid-12 {
+    grid-template-columns: repeat(4, minmax(0, 1fr));
+    gap: var(--space-4);
+  }
+
+  .col-span-12,
+  .col-span-8,
+  .col-span-7,
+  .col-span-6,
+  .col-span-5,
+  .col-span-4,
+  .col-span-3,
+  .md-span-4 {
+    grid-column: span 4;
+  }
+}
+
+/* Section Rhythm & Tonal Surface Bands */
+.section {
+  padding-block: clamp(3.5rem, 6vw, 6rem);
+  position: relative;
+}
+
+.section-compact {
+  padding-block: clamp(2.5rem, 4vw, 4rem);
+  position: relative;
+}
+
+.surface-canvas {
+  background-color: var(--color-surface-canvas);
+  color: var(--color-ink-primary);
+}
+
+.surface-elevated {
+  background-color: var(--color-surface-elevated);
+  color: var(--color-ink-primary);
+}
+
+.surface-ink {
+  background-color: var(--color-surface-ink);
+  color: var(--color-ink-inverse);
+}
+
+.surface-blue {
+  background-color: var(--color-brand-blue);
+  color: var(--color-ink-inverse);
+}
+
+.border-top-hairline {
+  border-block-start: 1px solid var(--color-border-subtle);
+}
+
+.border-bottom-hairline {
+  border-block-end: 1px solid var(--color-border-subtle);
+}
+
+.section-header {
+  display: grid;
+  grid-template-columns: repeat(12, minmax(0, 1fr));
+  gap: var(--space-4);
+  align-items: end;
+  padding-block-end: var(--space-6);
+  margin-block-end: var(--space-8);
+  border-block-end: 1px solid var(--color-border-subtle);
+}
+
+.surface-ink .section-header {
+  border-block-end-color: var(--color-border-inverse);
+}
+
+.section-header__main {
+  grid-column: span 8;
+  display: flex;
+  flex-direction: column;
+  gap: var(--space-2);
+}
+
+.section-header__action {
+  grid-column: span 4;
+  display: flex;
+  justify-content: flex-end;
+  align-items: flex-end;
+}
+
+@media (max-width: 900px) {
+  .section-header {
+    grid-template-columns: 1fr;
+  }
+  .section-header__main,
+  .section-header__action {
+    grid-column: auto;
+    justify-content: flex-start;
+  }
+}
+
+/* Stack & Cluster Utilities */
+.stack-2 > * + * { margin-block-start: var(--space-2); }
+.stack-3 > * + * { margin-block-start: var(--space-3); }
+.stack-4 > * + * { margin-block-start: var(--space-4); }
+.stack-6 > * + * { margin-block-start: var(--space-6); }
+.stack-8 > * + * { margin-block-start: var(--space-8); }
+
+.cluster {
+  display: flex;
+  flex-wrap: wrap;
+  align-items: center;
+  gap: var(--space-3);
+}
